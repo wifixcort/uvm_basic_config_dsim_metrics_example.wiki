@@ -6,6 +6,7 @@ Como dice la documentación para DSIM Desktop [how-to-use-uvm-in-dsim-desktop](h
 import uvm_pkg::*;
 
 Luego para cada archivo declarado en "Library Configuration" se le debe agregar la versión de UVM que se va a utilizar por ejemplo: "-uvm 1.2" para un archivo tipo driver:
+
 ![add_uvm_to_driver](https://github.com/wifixcort/uvm_basic_config_dsim_metrics_example/blob/main/img/add_uvm_to_driver.png)
 
 Luego se deben agregar dos configuraciones de simulación:
