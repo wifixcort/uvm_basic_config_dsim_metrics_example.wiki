@@ -5,7 +5,7 @@ Como dice la documentación para DSIM Desktop [how-to-use-uvm-in-dsim-desktop](h
 ```systemverilog
 `include "uvm_macros.svh"
 import uvm_pkg::*;
-```systemverilog
+```
 
 Luego para cada archivo declarado en "Library Configuration" se le debe agregar la versión de UVM que se va a utilizar por ejemplo: "-uvm 1.2" para un archivo tipo driver:
 
@@ -23,7 +23,7 @@ También en la línea de compilación, la imagen no necesariamente se debe llama
 
 ```systemverilog
 -top TB.top_hvl -L TB -L DUT  -genimage my_uvm_image -uvm 1.2 +acc+b  -waves waves.mxd
-```systemverilog
+```
 
 Ahora para el punto 2 vamos a agregar la imagen que se creó y le vamos a especificar cuál test queremos correr:
 
