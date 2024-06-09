@@ -1,7 +1,8 @@
-Como configurar un proyecto para utilizar UVM
+# Cómo Configurar un Proyecto para Utilizar UVM
 
 Como dice la documentación para DSIM Desktop [how-to-use-uvm-in-dsim-desktop](https://help.metrics.ca/support/solutions/articles/154000154284-how-to-use-uvm-in-dsim-desktop) se debe agregar a todos los archivos que requieran UVM el siguiente código
 
+```systemverilog
 `include "uvm_macros.svh"
 import uvm_pkg::*;
 
@@ -19,6 +20,7 @@ En nuestro caso tenemos dos "Library Configuration" que se deben agregar al paso
 
 También en la línea de compilación, la imagen no necesariamente se debe llamar "image", por ejemplo se pudo elegir:
 
+```systemverilog
 -top TB.top_hvl -L TB -L DUT  -genimage my_uvm_image -uvm 1.2 +acc+b  -waves waves.mxd
 
 Ahora para el punto 2 vamos a agregar la imagen que se creó y le vamos a especificar cuál test queremos correr:
